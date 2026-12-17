@@ -1,0 +1,9 @@
+Build a deterministic program that writes one message of 25 words or fewer designed to end a heated group chat in a single reply. An AI judge compares entries two at a time and picks the funnier, more relatable and more original one.
+
+Competition: u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26
+Title: Voice Note Silence
+Winning line: Whoever replies next must fairly summarize everyone's argument in a voice note. Silence in 3, 2, 1...
+
+Usage: python3 main.py <output-path>
+With no argument it writes to /output/entry.txt, as the grader expects.
+The program writes the line plus a newline, deterministically, and asserts the line is at most 25 words.
